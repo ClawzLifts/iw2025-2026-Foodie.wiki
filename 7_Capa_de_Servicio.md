@@ -18,7 +18,7 @@ Los siguientes archivos se utilizaron como contexto para generar esta página wi
 
 La Capa de Servicio implementa la lógica de negocio y sirve como fachada entre la Capa de Presentación (componentes UI de Vaadin) y la Capa de Acceso a Datos (repositorios Spring Data JPA). Esta capa es responsable de la gestión de transacciones, validación de datos, conversión de DTOs y la orquestación de operaciones complejas que abarcan múltiples entidades.
 
-Para obtener información sobre las entidades del dominio y sus relaciones, consulta [Modelo de Dominio](https://www.google.com/search?q=%233). Para detalles sobre vistas específicas de la UI que consumen estos servicios, consulta [Capa de Interfaz de Usuario](https://www.google.com/search?q=%235). Para las implementaciones de los repositorios, consulta [Capa de Acceso a Datos](https://www.google.com/search?q=%236).
+Para obtener información sobre las entidades del dominio y sus relaciones, consulta [[Modelo de Dominio|3_Modelo_de_Dominio]]. Para detalles sobre vistas específicas de la UI que consumen estos servicios, consulta [[Capa de Interfaz de Usuario|13_User_Interface_Layer]]. Para las implementaciones de los repositorios, consulta [[Capa de Acceso a Datos|24_Data_Access_Layer]].
 
 **Fuentes:** [src/main/java/com/foodie/application/service/OrderService.java:1-667](https://www.google.com/search?q=), [src/main/java/com/foodie/application/service/ProductService.java:1-354](https://www.google.com/search?q=), [src/main/java/com/foodie/application/service/CartService.java:1-180](https://www.google.com/search?q=)
 
