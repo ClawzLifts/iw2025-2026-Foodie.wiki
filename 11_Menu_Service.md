@@ -17,7 +17,7 @@ Los siguientes archivos se usaron como contexto para generar esta página wiki:
 
 Este documento describe **MenuService** y **MenuItemService**, los dos servicios responsables de gestionar la organización de menús y las asociaciones menú-producto en la aplicación Foodie. Estos servicios permiten a los administradores crear menús con nombre (por ejemplo, "Desayuno", "Especial Almuerzo"), asociar productos a esos menús y configurar metadatos como destacado y porcentaje de descuento para ítems específicos del menú.
 
-Para la gestión del catálogo de productos (operaciones CRUD sobre productos), consulta [Servicio de Productos](%234.2). Para la interfaz administrativa que consume estos servicios, consulta [Gestión de Productos y Menús UI](%235.2.3).
+Para la gestión del catálogo de productos (operaciones CRUD sobre productos), consulta [[Servicio de Productos|9_Product_Service]]. Para la interfaz administrativa que consume estos servicios, consulta [[UI de Gestión de Productos y Menús|21_Product_and_Menu_Management_UI]].
 
 ## Visión General
 
