@@ -238,7 +238,7 @@ El modelo de dominio consta de entidades JPA anotadas con `@Entity`, `@Table` y 
 
 - `ProductList`: Snapshot denormalizado de ítems del pedido almacenado como JSONB en `Order.items`
 
-Consulta [Modelo de Dominio](#3) para especificaciones detalladas de entidades.
+Consulta [[Modelo de Dominio|3_Modelo_de_Dominio]] para especificaciones detalladas de entidades.
 
 ### Capa 5: Persistencia
 
