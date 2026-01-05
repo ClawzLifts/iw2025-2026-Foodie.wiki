@@ -17,7 +17,7 @@ Los siguientes archivos se utilizaron como contexto para generar esta página wi
 
 El Servicio de Productos (`ProductService`) gestiona el catálogo de productos para la aplicación Foodie. Proporciona la lógica de negocio para crear, actualizar, eliminar y recuperar productos, junto con la gestión de sus asociaciones con alérgenos e ingredientes. Este servicio maneja operaciones transaccionales, preocupaciones de carga diferida (lazy-loading) y conversiones DTO para la capa de presentación.
 
-Para la vinculación entre menú y productos y la gestión de ítems destacados, ver [Servicios de Menú](%234.4). Para operaciones específicas de alérgenos más allá de las asociaciones de productos, ver [Servicios de Soporte](%234.5).
+Para la vinculación entre menú y productos y la gestión de ítems destacados, ver [[Servicios de Menú|11_Menu_Service]]. Para operaciones específicas de alérgenos más allá de las asociaciones de productos, ver [[Servicios de Soporte|12_Supporting_Services]].
 
 **Fuentes:** [src/main/java/com/foodie/application/service/ProductService.java:1-354]()
 
