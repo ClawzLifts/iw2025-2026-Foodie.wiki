@@ -5,11 +5,11 @@
 
 Los siguientes archivos se utilizaron como contexto para generar esta página wiki:
 
-* [src/main/java/com/foodie/application/domain/Allergen.java]
-* [src/main/java/com/foodie/application/domain/Product.java]
-* [src/main/java/com/foodie/application/dto/ProductDto.java]
-* [src/main/java/com/foodie/application/service/MenuItemService.java]
-* [src/main/java/com/foodie/application/service/ProductService.java]
+* [src/main/java/com/foodie/application/domain/Allergen.java](src/main/java/com/foodie/application/domain/Allergen.java)
+* [src/main/java/com/foodie/application/domain/Product.java](src/main/java/com/foodie/application/domain/Product.java)
+* [src/main/java/com/foodie/application/dto/ProductDto.java](src/main/java/com/foodie/application/dto/ProductDto.java)
+* [src/main/java/com/foodie/application/service/MenuItemService.java](src/main/java/com/foodie/application/service/MenuItemService.java)
+* [src/main/java/com/foodie/application/service/ProductService.java](src/main/java/com/foodie/application/service/ProductService.java)
 
 </details>
 
@@ -17,9 +17,9 @@ Los siguientes archivos se utilizaron como contexto para generar esta página wi
 
 El Servicio de Productos (`ProductService`) gestiona el catálogo de productos para la aplicación Foodie. Proporciona la lógica de negocio para crear, actualizar, eliminar y recuperar productos, junto con la gestión de sus asociaciones con alérgenos e ingredientes. Este servicio maneja operaciones transaccionales, preocupaciones de carga diferida (lazy-loading) y conversiones DTO para la capa de presentación.
 
-Para la vinculación entre menú y productos y la gestión de ítems destacados, ver `Servicios de Menú`. Para operaciones específicas de alérgenos más allá de las asociaciones de productos, ver `Servicios de Soporte`.
+Para la vinculación entre menú y productos y la gestión de ítems destacados, ver [Servicios de Menú](%234.4). Para operaciones específicas de alérgenos más allá de las asociaciones de productos, ver [Servicios de Soporte](%234.5).
 
-**Fuentes:** [src/main/java/com/foodie/application/service/ProductService.java:1-354]
+**Fuentes:** [src/main/java/com/foodie/application/service/ProductService.java:1-354]()
 
 ---
 
@@ -38,7 +38,7 @@ Para la vinculación entre menú y productos y la gestión de ítems destacados,
 | **Conversión DTO** | Transformar entidades de dominio a DTOs para consumo de la UI |
 | **Gestión de Transacciones** | Asegurar consistencia de datos a través de operaciones `@Transactional` |
 
-**Fuentes:** [src/main/java/com/foodie/application/service/ProductService.java:17-31]
+**Fuentes:** [src/main/java/com/foodie/application/service/ProductService.java:17-31]()
 
 ---
 
@@ -85,7 +85,7 @@ graph TB
 * `IngredientRepository` - Repositorio para consultar entidades de ingredientes por nombre.
 * `IngredientService` - Servicio para buscar o crear entidades de ingredientes.
 
-**Fuentes:** [src/main/java/com/foodie/application/service/ProductService.java:20-31], [src/main/java/com/foodie/application/domain/Product.java:36-50]
+**Fuentes:** [src/main/java/com/foodie/application/service/ProductService.java:20-31](), [src/main/java/com/foodie/application/domain/Product.java:36-50]()
 
 ---
 
@@ -126,7 +126,7 @@ classDiagram
 * Relaciones `@ManyToMany` con `@JoinTable` para alérgenos e ingredientes.
 * `@ToString(exclude = "allergens")` - Previene recursión infinita en toString().
 
-**Fuentes:** [src/main/java/com/foodie/application/domain/Product.java:8-52], [src/main/java/com/foodie/application/domain/Allergen.java:1-23]
+**Fuentes:** [src/main/java/com/foodie/application/domain/Product.java:8-52](), [src/main/java/com/foodie/application/domain/Allergen.java:1-23]()
 
 ---
 
@@ -174,7 +174,7 @@ graph LR
 * Los ingredientes se resuelven vía `ingredientService.findOrCreateByNames()`, lo cual crea ingredientes faltantes automáticamente.
 * Todas las operaciones son transaccionales para asegurar atomicidad.
 
-**Fuentes:** [src/main/java/com/foodie/application/service/ProductService.java:164-243]
+**Fuentes:** [src/main/java/com/foodie/application/service/ProductService.java:164-243]()
 
 ---
 
@@ -228,7 +228,7 @@ graph TB
 
 **Patrón Importante:** Los métodos de actualización granular (nombre, precio, descripción) confían en el "dirty checking" de JPA y no llaman explícitamente a `save()`, mientras que los métodos de actualización completa llaman explícitamente a `productRepository.save()`.
 
-**Fuentes:** [src/main/java/com/foodie/application/service/ProductService.java:99-349]
+**Fuentes:** [src/main/java/com/foodie/application/service/ProductService.java:99-349]()
 
 ---
 
@@ -283,7 +283,7 @@ graph TB
 3. Modificar la colección usando `addAll()` o `removeAll()`.
 4. El dirty checking de JPA auto-persiste los cambios dentro de la transacción.
 
-**Fuentes:** [src/main/java/com/foodie/application/service/ProductService.java:120-153]
+**Fuentes:** [src/main/java/com/foodie/application/service/ProductService.java:120-153]()
 
 ---
 
@@ -351,7 +351,7 @@ if (product.getIngredients() != null) {
 
 Este patrón fuerza a Hibernate a cargar las colecciones antes de que la transacción cierre, previniendo excepciones cuando la UI accede a estas relaciones fuera del contexto transaccional.
 
-**Fuentes:** [src/main/java/com/foodie/application/service/ProductService.java:42-96]
+**Fuentes:** [src/main/java/com/foodie/application/service/ProductService.java:42-96]()
 
 ---
 
@@ -435,7 +435,7 @@ graph LR
 * Simplifica la visualización de alérgenos/ingredientes (solo nombres).
 * Reduce los datos transferidos al cliente (sin metadatos de entidad).
 
-**Fuentes:** [src/main/java/com/foodie/application/dto/ProductDto.java:1-59]
+**Fuentes:** [src/main/java/com/foodie/application/dto/ProductDto.java:1-59]()
 
 ---
 
@@ -465,7 +465,7 @@ graph TD
 * Validación: Lanza `EntityNotFoundException` si el producto no existe.
 * Cascada: JPA maneja la eliminación en cascada de las entradas de tablas de unión (product_allergen, product_ingredient).
 
-**Fuentes:** [src/main/java/com/foodie/application/service/ProductService.java:33-39]
+**Fuentes:** [src/main/java/com/foodie/application/service/ProductService.java:33-39]()
 
 ---
 
@@ -489,7 +489,7 @@ Todas las operaciones mutables en `ProductService` están anotadas con `@Transac
 * **Manejo de Excepciones:** `EntityNotFoundException` se lanza para IDs inválidos, disparando rollback.
 * **Lazy Loading:** Las colecciones deben ser accedidas dentro del límite transaccional para evitar excepciones.
 
-**Fuentes:** [src/main/java/com/foodie/application/service/ProductService.java:33-349]
+**Fuentes:** [src/main/java/com/foodie/application/service/ProductService.java:33-349]()
 
 ---
 
@@ -537,20 +537,20 @@ graph TB
 
 * `ProductService` delega la creación/búsqueda de ingredientes a `IngredientService.findOrCreateByNames()`.
 * Esto asegura una gestión consistente de entidades de ingredientes a través del sistema.
-* [src/main/java/com/foodie/application/service/ProductService.java:216-218]
+* [src/main/java/com/foodie/application/service/ProductService.java:216-218]()
 
 **ProductService → AllergenService:**
 
 * ProductService consulta `AllergenRepository` directamente por rendimiento (no se necesita lógica de creación).
-* Los alérgenos son gestionados separadamente por `AllergenService` (ver [Servicios de Soporte](https://www.google.com/search?q=%234.5)).
+* Los alérgenos son gestionados separadamente por `AllergenService` (ver [Servicios de Soporte](%234.5)).
 
 **MenuItemService → ProductRepository:**
 
 * `MenuItemService` consulta directamente `ProductRepository` al crear ítems de menú.
 * Esto evita dependencia circular entre ProductService y MenuItemService.
-* [src/main/java/com/foodie/application/service/MenuItemService.java:52-54]
+* [src/main/java/com/foodie/application/service/MenuItemService.java:52-54]()
 
-**Fuentes:** [src/main/java/com/foodie/application/service/ProductService.java:23-31], [src/main/java/com/foodie/application/service/MenuItemService.java:16-24]
+**Fuentes:** [src/main/java/com/foodie/application/service/ProductService.java:23-31](), [src/main/java/com/foodie/application/service/MenuItemService.java:16-24]()
 
 ---
 
@@ -567,4 +567,4 @@ graph TB
 
 El servicio sigue las mejores prácticas de Spring con inyección por constructor, transacciones declarativas y clara separación de preocupaciones.
 
-**Fuentes:** [src/main/java/com/foodie/application/service/ProductService.java:1-354], [src/main/java/com/foodie/application/domain/Product.java:1-54], [src/main/java/com/foodie/application/dto/ProductDto.java:1-59]
+**Fuentes:** [src/main/java/com/foodie/application/service/ProductService.java:1-354](), [src/main/java/com/foodie/application/domain/Product.java:1-54](), [src/main/java/com/foodie/application/dto/ProductDto.java:1-59]()
