@@ -4,7 +4,7 @@
 * [[Capa de Acceso a Datos|24_Data_Access_Layer]]
 * [[Arquitectura del Sistema|2_Arquitectura_del_Sistema]]
 * [[Modelo de Dominio|3_Modelo_de_Dominio]]
-* [[Dominio de Pedido|4_Dominio_de_Pedido]]
+* [[Dominio de Pedido|4_Dominio_de_Pedidos]]
 * [[Dominio de Producto y Menú|5_Dominio_de_Producto_y_Menú]]
 * [[Dominio de Usuario|6_Dominio_de_Usuario]]
 
@@ -35,7 +35,7 @@
 #### Flujos de Trabajo
 * [[Flujos de Trabajo Clave|25_Key_Workflows]]
 * [[Flujo de Pedido del Cliente|26_Customer_Order_Flow]]
-* [[Flujo de Cumplimiento de Pedido|27_Order_Fullfillment_Flow]]
+* [[Flujo de Cumplimiento de Pedido|27_Order_Fulfillment_Flow]]
 * [[Operaciones Administrativas|28_Administrative_Operations]]
 
 #### Seguridad
