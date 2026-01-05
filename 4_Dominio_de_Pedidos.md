@@ -16,7 +16,7 @@ Los siguientes archivos se usaron como contexto para generar esta página wiki:
 
 Este documento describe el dominio de Pedidos en la aplicación Foodie, incluyendo la estructura de la entidad `Order`, el patrón de snapshot `ProductList` para el almacenamiento de ítems, el ciclo de vida de `OrderStatus` y las operaciones de la capa de servicios para la gestión de pedidos.
 
-Para información sobre el procesamiento de pagos, consulta [Servicios de Apoyo](#4.5). Para los componentes de UI de rastreo de pedidos, consulta [Order Tracking and Profile](#5.1.3). Para funciones administrativas de gestión de pedidos, consulta [Order Management UI](#5.2.2).
+Para información sobre el procesamiento de pagos, consulta [[Servicios de Apoyo|12_Supporting_Services]]. Para los componentes de UI de rastreo de pedidos, consulta [[Seguimiento de Pedidos y Perfil|17_Order_Tracking_and_Profile]]. Para funciones administrativas de gestión de pedidos, consulta [[UI de Gestión de Pedidos|20_Order_Management_UI]].
 
 ---
 
