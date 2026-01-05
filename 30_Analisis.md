@@ -262,13 +262,13 @@ A continuación, se detalla los requisitos funcionales de la aplicación.
 - Objetivo: Actualizar datos o estado del pedido.
 - Precondición: Pedido en estado modificable; autenticación.
 - Flujo principal:
-1. Usuario (si permitido) o Admin solicita edición del pedido.
-2. Verificar estado del pedido (solo en estados modificables) y permisos.
-3. Aplicar cambios permitidos (dirección, notas) y validar reglas de negocio.
-4. Persistir cambios y registrar historial.
+  1. Usuario (si permitido) o Admin solicita edición del pedido.
+  2. Verificar estado del pedido (solo en estados modificables) y permisos.
+  3. Aplicar cambios permitidos (dirección, notas) y validar reglas de negocio.
+  4. Persistir cambios y registrar historial.
 - Flujos alternativos:
-- A1: Pedido en estado no modificable → denegar modificación.
-- A2: Cambio que afecta precio/stock → recalcular totales y solicitar confirmación.
+  - A1: Pedido en estado no modificable → denegar modificación.
+  - A2: Cambio que afecta precio/stock → recalcular totales y solicitar confirmación.
 - Postcondición: Pedido actualizado; registro de cambios.
 - Relaciones: Extiende `Mostrar Pedido`, incluye validación de reglas negocio.
 
