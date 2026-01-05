@@ -15,7 +15,7 @@ Los siguientes archivos se usaron como contexto para generar esta página de la 
 
 ## Propósito y Alcance
 
-Este documento describe el modelo de dominio del catálogo de productos y la organización de menús en la aplicación Foodie. Cubre las entidades `Product`, `Allergen` e `Ingredient`, la estructura de relación entre `Menu` y `MenuItem`, y los patrones de transferencia de datos usados para la información de productos. Para instantáneas de productos relacionadas con pedidos, ver [Order Domain](#3.1). Para el perfil de usuario y preferencias de alérgenos, ver [User Domain](#3.3). Para operaciones de gestión de productos y menús, ver [Product Service](#4.2) y [Menu Services](#4.4).
+Este documento describe el modelo de dominio del catálogo de productos y la organización de menús en la aplicación Foodie. Cubre las entidades `Product`, `Allergen` e `Ingredient`, la estructura de relación entre `Menu` y `MenuItem`, y los patrones de transferencia de datos usados para la información de productos. Para instantáneas de productos relacionadas con pedidos, ver [[Dominio de Pedido|4_Dominio_de_Pedidos]]. Para el perfil de usuario y preferencias de alérgenos, ver [[Dominio de Usuario|6_Dominio_de_Usuario]]. Para operaciones de gestión de productos y menús, ver [[Dominio de Producto y Menú|5_Dominio_de_Producto_y_Menú]].
 
 **Fuentes:** [src/main/java/com/foodie/application/domain/Product.java:1-54](), [src/main/java/com/foodie/application/domain/Allergen.java:1-23]()
 
