@@ -16,7 +16,7 @@ Los siguientes archivos se usaron como contexto para generar esta página wiki:
 
 Este documento describe la capa de presentación de la aplicación Foodie, que está construida usando el framework Vaadin 24+ para renderizado de UI Java del lado del servidor. La Capa de Interfaz de Usuario abarca todas las clases de vistas, componentes, layouts y mecanismos de enrutamiento que proporcionan tanto interfaces orientadas al cliente como administrativas. Es responsable de renderizar HTML/CSS/JavaScript en el navegador, gestionar interacciones de usuario y comunicarse con la capa de servicios ([#4]()).
 
-Para información sobre las vistas públicas específicas (landing page, menú, checkout), consulta [Vistas Públicas](%235.1). Para detalles sobre la funcionalidad de la interfaz administrativa, consulta [Interfaz de Administración](%235.2). Para componentes UI compartidos como carrito y diálogos de pago, consulta [Componentes Compartidos](%235.3). La integración con la capa de servicios está documentada en [Capa de Servicios](%234).
+Para información sobre las vistas públicas específicas (landing page, menú, checkout), consulta [[Vistas Públicas|14_Public_Views]]. Para detalles sobre la funcionalidad de la interfaz administrativa, consulta [[Interfaz de Administración|18_Admin_Interface]]. Para componentes UI compartidos como carrito y diálogos de pago, consulta [[Componentes Compartidos|23_Shared_Components]]. La integración con la capa de servicios está documentada en [[Capa de Servicio|7_Capa_de_Servicio]].
 
 ## Visión Arquitectónica
 
