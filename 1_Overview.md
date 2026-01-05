@@ -10,7 +10,7 @@ Los siguientes archivos se usaron como contexto para generar esta página wiki:
 
 </details>
 
-Este documento proporciona una introducción de alto nivel a la aplicación Foodie, incluyendo su propósito de negocio, capacidades principales, fundamentos arquitectónicos y stack tecnológico. Para información detallada sobre subsistemas específicos, consulta [Arquitectura del Sistema](#2), [Modelo de Dominio](#3), [Capa de Servicios](#4) y [Capa de Interfaz de Usuario](#5).
+Este documento proporciona una introducción de alto nivel a la aplicación Foodie, incluyendo su propósito de negocio, capacidades principales, fundamentos arquitectónicos y stack tecnológico. Para información detallada sobre subsistemas específicos, consulta [[Arquitectura del Sistema|2_Arquitectura_del_Sistema]], [[Modelo de Dominio|3_Modelo_de_Dominio]], [[Capa de Servicio|7_Capa_de_Servicio]] y [[Capa de Interfaz de Usuario|13_User_Interface_Layer]].
 
 ## Propósito y Alcance
 
@@ -204,7 +204,7 @@ La aplicación organiza la lógica de negocio alrededor de conceptos centrales d
 - **MenuItem**: Entidad de unión que enlaza productos con menús con metadatos adicionales (destacado, porcentaje de descuento)
 - **User**: Entidad de cuenta que soporta roles de cliente y administrador
 
-Para detalles de las relaciones entre entidades, consulta [Modelo de Dominio](#3).
+Para detalles de las relaciones entre entidades, consulta [[Modelo de Dominio|3_Modelo_de_Dominio]].
 
 ### Límites de los Servicios
 
@@ -224,7 +224,7 @@ La capa de servicios define 11 clases de servicio distintas, cada una con respon
 | `IngredientService`    | Gestión de datos maestros de ingredientes                                 | `IngredientRepository`                                      |
 | `EstablishmentService` | Gestión de información del establecimiento                                | Repositorios de establecimiento                             |
 
-Para detalles de implementación, consulta [Capa de Servicios](#4).
+Para detalles de implementación, consulta [[Capa de Servicio|7_Capa_de_Servicio]].
 
 ### Arquitectura de Componentes UI
 
@@ -242,7 +242,7 @@ La capa de presentación sigue una arquitectura basada en componentes usando el 
 - Vistas públicas: `MainView`, `MenuView`, `CheckoutView`, `MyOrdersView`, `ProfileView`
 - Vistas admin: `AdminPanelView` con componentes de gestión embebidos
 
-Para detalles de la arquitectura UI, consulta [Capa de Interfaz de Usuario](#5).
+Para detalles de la arquitectura UI, consulta [[Capa de Interfaz de Usuario|13_User_Interface_Layer]].
 
 ## Patrones de Flujo de Datos
 
@@ -254,7 +254,7 @@ Para detalles de la arquitectura UI, consulta [Capa de Interfaz de Usuario](#5).
 4. El cliente envía el pedido → `OrderService.addOrder()` crea la entidad `Order` con un snapshot JSON de los ítems
 5. El pedido se persiste en PostgreSQL vía `OrderRepository`
 
-Para el flujo completo, consulta [Customer Order Flow](#7.1).
+Para el flujo completo, consulta [[Flujo de Pedido del Cliente|26_Customer_Order_Flow]].
 
 ### Flujo de Operaciones Administrativas
 
@@ -263,7 +263,7 @@ Para el flujo completo, consulta [Customer Order Flow](#7.1).
 3. El admin configura el menú → `MenuManagementComponent` llama a `MenuService` y `MenuItemService`
 4. El admin cierra la caja → `CashClosingComponent` llama a `CashClosingService.closeCash()` con montos reales
 
-Para flujos administrativos, consulta [Administrative Operations](#7.3).
+Para flujos administrativos, consulta [[Operaciones Administrativas|28_Administrative_Operations]].
 
 ## Navegación y Control de Acceso
 
