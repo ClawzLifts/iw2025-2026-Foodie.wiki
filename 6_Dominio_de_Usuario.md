@@ -15,7 +15,7 @@ Los siguientes archivos se utilizaron como contexto para generar esta página wi
 
 ## Propósito y Alcance
 
-Este documento describe el modelo de dominio de Usuario, que representa a los usuarios autenticados en la aplicación Foodie. Cubre la estructura de la entidad `User`, el control de acceso basado en roles a través de la relación `Role`, mecanismos de autenticación, gestión de perfiles y la relación usuario-pedido. Para información sobre las entidades de pedido y su ciclo de vida, ver [Dominio de Pedidos](https://www.google.com/search?q=%233.1). Para información sobre la capa de servicio que gestiona las operaciones de usuario, ver [Servicios de Soporte](https://www.google.com/search?q=%234.5).
+Este documento describe el modelo de dominio de Usuario, que representa a los usuarios autenticados en la aplicación Foodie. Cubre la estructura de la entidad `User`, el control de acceso basado en roles a través de la relación `Role`, mecanismos de autenticación, gestión de perfiles y la relación usuario-pedido. Para información sobre las entidades de pedido y su ciclo de vida, ver [[Dominio de Pedido|4_Dominio_de_Pedidos]]. Para información sobre la capa de servicio que gestiona las operaciones de usuario, ver [[Servicios de Soporte|12_Supporting_Services]].
 
 ---
 
