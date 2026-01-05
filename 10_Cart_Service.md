@@ -15,7 +15,7 @@ Los siguientes archivos se usaron como contexto para generar esta página wiki:
 
 El Servicio de Carrito (`CartService`) proporciona la gestión del carrito de compras basado en sesión para la aplicación Foodie. Este servicio almacena los datos del carrito en `VaadinSession` en lugar de persistirlos en la base de datos, permitiendo operaciones rápidas sin sobrecarga de base de datos. El servicio gestiona la adición, eliminación y modificación de productos en el carrito del usuario, calcula totales y administra el estado del carrito durante toda la sesión de compra.
 
-Para la creación y persistencia de pedidos tras el checkout, consulta [Servicio de Pedidos](%234.1). Para los componentes de UI que muestran el contenido del carrito, consulta [Compra y Checkout](%235.1.2).
+Para la creación y persistencia de pedidos tras el checkout, consulta [[Servicio de Pedidos|8_Order_Service]]. Para los componentes de UI que muestran el contenido del carrito, consulta [[Compras y Checkout|16_Shopping_and_Checkout]].
 
 **Fuentes:** [src/main/java/com/foodie/application/service/CartService.java:1-181]()
 
