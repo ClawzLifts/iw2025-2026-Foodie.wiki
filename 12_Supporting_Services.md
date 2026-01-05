@@ -16,7 +16,7 @@ Los siguientes archivos se usaron como contexto para generar esta página wiki:
 
 ## Propósito y Alcance
 
-Este documento describe los servicios de apoyo en la capa de servicios de la aplicación Foodie. Estos servicios proporcionan funcionalidades especializadas que complementan los servicios de negocio principales documentados en [Servicio de Pedidos](%234.1), [Servicio de Productos](%234.2), [Servicio de Carrito](%234.3) y [Servicios de Menú](%234.4).
+Este documento describe los servicios de apoyo en la capa de servicios de la aplicación Foodie. Estos servicios proporcionan funcionalidades especializadas que complementan los servicios de negocio principales documentados en [[Servicio de Pedidos|8_Order_Service]], [[Servicio de Productos|9_Product_Service]], [[Servicio de Carrito|10_Cart_Service]] y [[Servicios de Menú|11_Menu_Service]].
 
 Los servicios de apoyo gestionan:
 
