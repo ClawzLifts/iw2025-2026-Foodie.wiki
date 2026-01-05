@@ -16,9 +16,9 @@ Los siguientes archivos se utilizaron como contexto para generar esta página wi
 
 El **OrderService** es el componente central de lógica de negocio responsable de gestionar todas las operaciones de pedidos en la aplicación Foodie. Maneja la creación de pedidos, gestión de ítems, seguimiento de estado, filtrado y generación de analíticas de ventas. Este servicio actúa como la interfaz principal entre la capa de presentación y la capa de persistencia de pedidos.
 
-Para información sobre la entidad de dominio Order y sus relaciones, ver [Dominio de Pedidos](https://www.google.com/search?q=%233.1). Para componentes de UI que consumen este servicio, ver [UI de Gestión de Pedidos](https://www.google.com/search?q=%235.2.2) y [Seguimiento de Pedidos y Perfil](https://www.google.com/search?q=%235.1.3). Para operaciones del carrito de compras previas a la creación del pedido, ver [Servicio de Carrito](https://www.google.com/search?q=%234.3).
+Para información sobre la entidad de dominio Order y sus relaciones, ver [[Dominio de Pedido|4_Dominio_de_Pedidos]]. Para componentes de UI que consumen este servicio, ver [[UI de Gestión de Pedidos|20_Order_Management_UI]] y [[Seguimiento de Pedidos y Perfil|17_Order_Tracking_and_Profile]]. Para operaciones del carrito de compras previas a la creación del pedido, ver [[Servicio de Carrito|10_Cart_Service]].
 
-**Fuentes:** [src/main/java/com/foodie/application/service/OrderService.java:1-667](https://www.google.com/search?q=)
+**Fuentes:** [src/main/java/com/foodie/application/service/OrderService.java:1-667]()
 
 ---
 
