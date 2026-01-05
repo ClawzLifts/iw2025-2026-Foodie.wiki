@@ -15,7 +15,7 @@ Los siguientes archivos se usaron como contexto para generar esta página wiki:
 
 Este documento describe la arquitectura general del sistema de la aplicación Foodie, incluyendo su diseño en capas, el stack tecnológico, la integración de frameworks y los patrones de interacción entre componentes. Proporciona una visión técnica de cómo los componentes arquitectónicos principales se integran para formar un sistema de gestión de restaurantes cohesionado.
 
-Para información detallada sobre entidades de dominio y sus relaciones, consulta [Modelo de Dominio](#3). Para la implementación de la lógica de negocio a nivel de servicios, consulta [Capa de Servicios](#4). Para componentes y vistas de la interfaz de usuario, consulta [Capa de Interfaz de Usuario](#5).
+Para información detallada sobre entidades de dominio y sus relaciones, consulta [[Modelo de Dominio|3_Modelo_de_Dominio]]. Para la implementación de la lógica de negocio a nivel de servicios, consulta [[Capa de Servicio|7_Capa_de_Servicio]]. Para componentes y vistas de la interfaz de usuario, consulta [[Capa de Interfaz de Usuario|13_User_Interface_Layer]].
 
 ---
 
