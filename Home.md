@@ -1,5 +1,3 @@
-Índice
-
 ### Documentación Foodie
 * [[Introducción|1_Overview]]
 * [[Análisis de Requisitos|30_Analisis]]
