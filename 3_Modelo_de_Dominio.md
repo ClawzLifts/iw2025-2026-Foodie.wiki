@@ -20,7 +20,7 @@ Los siguientes archivos se usaron como contexto para generar esta página wiki:
 
 Este documento ofrece una visión completa del modelo de dominio de la aplicación Foodie, incluyendo las entidades centrales, sus relaciones y los patrones de persistencia de datos. El modelo de dominio representa los conceptos de negocio fundamentales de un sistema de gestión de restaurantes: productos, pedidos, usuarios, menús, alérgenos e ingredientes.
 
-Para información sobre cómo se persisten estas entidades en la base de datos, consulta [Capa de Acceso a Datos](#6). Para detalles sobre cómo los servicios interactúan con estas entidades, consulta [Capa de Servicios](#4). Para áreas de dominio específicas, consulta [Dominio de Pedidos](#3.1), [Dominio de Productos y Menús](#3.2) y [Dominio de Usuarios](#3.3).
+Para información sobre cómo se persisten estas entidades en la base de datos, consulta [[Capa de Acceso a Datos|24_Data_Access_Layer]]. Para detalles sobre cómo los servicios interactúan con estas entidades, consulta [[Capa de Servicio|7_Capa_de_Servicio]]. Para áreas de dominio específicas, consulta [[Dominio de Pedido|4_Dominio_de_Pedidos]], [[Dominio de Producto y Menú|5_Dominio_de_Producto_y_Menú]] y [[Dominio de Usuario|6_Dominio_de_Usuario]].
 
 ---
 
