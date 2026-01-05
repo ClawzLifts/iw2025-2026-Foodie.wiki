@@ -17,7 +17,7 @@ Los siguientes archivos se utilizaron como contexto para generar esta página wi
 
 Este documento describe la implementación de la capa de acceso a datos en la aplicación Foodie, la cual utiliza Spring Data JPA para abstraer las operaciones de base de datos. La capa de acceso a datos consiste en interfaces de repositorio que proporcionan operaciones CRUD y métodos de consulta personalizados para interactuar con la base de datos PostgreSQL.
 
-Esta página cubre interfaces de repositorio, métodos de consulta, patrones de gestión de transacciones y estrategias de carga diferida (lazy loading). Para definiciones de entidades de dominio y relaciones, ver [Modelo de Dominio](%233). Para lógica de negocio que usa estos repositorios, ver [[Capa de Servicio|7_Capa_de_Servicio]].
+Esta página cubre interfaces de repositorio, métodos de consulta, patrones de gestión de transacciones y estrategias de carga diferida (lazy loading). Para definiciones de entidades de dominio y relaciones, ver [[Modelo de Dominio|3_Modelo_de_Dominio]]. Para lógica de negocio que usa estos repositorios, ver [[Capa de Servicio|7_Capa_de_Servicio]].
 
 ---
 
