@@ -522,15 +522,6 @@ A continuación, se detalla los requisitos funcionales de la aplicación.
 | transaction_reference | varchar(255)  |          No | Id proveedor             |
 | created_at            | timestamp     |          Sí |                          |
 
-## Entidad: `cart` (opcional)
-
-| Campo        | Tipo                | Obligatorio | Comentarios                 |
-| ------------ | ------------------- | ----------: | --------------------------- |
-| user_id      | users               |          No | Nullable para anónimo       |
-| items        | jsonb               |          Sí | Lista provisional de líneas |
-| total_amount | numeric(10,2)       |          Sí | Calculado                   |
-| status       | varchar(50)         |          Sí | active, ordered             |
-| created_at   | timestamp           |          Sí |                             |
 
 ## Diagrama Conceptual
-<img width="834" height="884" alt="image" src="https://github.com/user-attachments/assets/e0f4efee-a446-45e7-925e-27a6ead4ed47" />
+<img width="834" height="833" alt="image" src="https://github.com/user-attachments/assets/af76e399-4f1f-482f-a9da-b0347cef158c" />
